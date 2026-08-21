@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>تمرین جدول ضرب</title>
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="game">
+    <h1>تمرین جدول ضرب ✖️</h1>
+
+    <p id="question"></p>
+
+    <input
+      type="number"
+      id="answer"
+      placeholder="جواب را وارد کن"
+    >
+
+    <div class="buttons">
+      <button onclick="checkAnswer()">بررسی</button>
+      <button onclick="newQuestion()">سؤال بعدی</button>
+    </div>
+
+    <p id="result"></p>
+
+    <p class="score">
+      امتیاز: <span id="score">0</span>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js");
+    }
+  </script>
+
+</body>
+</html>

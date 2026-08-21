@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f4ff;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game {
+  background: white;
+  width: 90%;
+  max-width: 380px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #ccc;
+}
+
+h1 {
+  color: #4f46e5;
+  font-size: 25px;
+}
+
+#question {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 25px 0;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  text-align: center;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #4f46e5;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+button {
+  padding: 11px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3730a3;
+}
+
+#result {
+  font-size: 18px;
+  font-weight: bold;
+  min-height: 25px;
+}
+
+.score {
+  font-size: 18px;
+}
+
+#score {
+  color: #4f46e5;
+  font-weight: bold;
+}
